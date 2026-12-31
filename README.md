@@ -94,7 +94,6 @@ An interactive Power BI report was developed to analyze business performance acr
 - **Git & GitHub:** Version control and project documentation.
 
 ## Project Structure
-
 ```text
 Food-Delivery-Analytics/
 │
@@ -110,8 +109,12 @@ Food-Delivery-Analytics/
 │   ├── 02_Restaurants_and_customer_visuals.png
 │   └── 03_Delivery and Operations.png
 │
+├── PowerBI/
+│   └── Food_Delivery_Analytics.pbix
+│
 └── README.md
 ```
+
 
 ## Conclusion
 This project provided an end-to-end practical application of SQL and Power BI for analyzing food delivery business operations.
