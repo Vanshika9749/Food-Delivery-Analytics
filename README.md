@@ -85,4 +85,4 @@ An interactive Power BI report was developed to analyze business performance acr
 ![Restaurant & Customer Analysis](Dashboard_Screenshots/02_Restaurants_and_customer_visuals.png)
 
 ## 3.Delivery and Operations
-![Delivery & Operations](Dashboard_Screenshots/03_Delivery%20and%20Operations%20.png)
+![Delivery & Operations](Dashboard_Screenshots/03_Delivery%20and%20Operations.png)
