@@ -86,3 +86,35 @@ An interactive Power BI report was developed to analyze business performance acr
 
 ## 3.Delivery and Operations
 ![Delivery & Operations](Dashboard_Screenshots/03_Delivery%20and%20Operations.png)
+
+## Tools & Technologies
+- **MySQL:** Database creation, data exploration, validation, cleaning, and business analysis.
+- **Power BI:** Data modeling, DAX measures, interactive dashboards, and data visualization.
+- **Power Query:** Data transformation and preparation.
+- **Git & GitHub:** Version control and project documentation.
+
+## Project Structure
+
+```text
+Food-Delivery-Analytics/
+│
+├── SQL_Analysis/
+│   ├── 01_Database_Setup_and_Exploration.sql
+│   ├── 02_Data_Validation.sql
+│   ├── 03_Data_Cleaning.sql
+│   ├── 04_Data_Cleaning_Report.sql
+│   └── 05_Business_Analysis.sql
+│
+├── Dashboard_Screenshots/
+│   ├── 01_Exceutive_Overview.png
+│   ├── 02_Restaurants_and_customer_visuals.png
+│   └── 03_Delivery and Operations.png
+│
+└── README.md
+```
+
+## Conclusion
+This project provided an end-to-end practical application of SQL and Power BI for analyzing food delivery business operations.
+By combining data exploration, validation, cleaning, business analysis, and interactive visualization, the project demonstrates how raw transactional data can be transformed into meaningful business insights.
+The analysis highlights key performance indicators and operational trends that can help businesses make informed, data-driven decisions.
+
