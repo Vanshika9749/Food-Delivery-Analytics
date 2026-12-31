@@ -74,8 +74,12 @@ An interactive Power BI report was developed to analyze business performance acr
 - **Delivery Operations:** Traffic conditions and weather were analyzed to understand their relationship with delivery performance.
 - **SLA Performance:** Delivery records were analyzed across On-Time, Minor Delay, and Severe Breach categories.
 
-## Dashboard Screenshots
 
+### Download Power BI Report
+The complete interactive Power BI report is available below:
+[Download Food Delivery Analytics Dashboard (.pbix)](PowerBI/Food_Delivery_Analytics.pbix)
+
+## Dashboard Screenshots
 ### 1. Executive Overview
 
 ![Executive Overview](Dashboard_Screenshots/01_Exceutive_Overview.png)
