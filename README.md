@@ -73,3 +73,16 @@ An interactive Power BI report was developed to analyze business performance acr
 - **Delivery Performance:** Average actual delivery time was 46.24 minutes, compared with an estimated delivery time of 38.60 minutes.
 - **Delivery Operations:** Traffic conditions and weather were analyzed to understand their relationship with delivery performance.
 - **SLA Performance:** Delivery records were analyzed across On-Time, Minor Delay, and Severe Breach categories.
+
+## Dashboard Screenshots
+
+### 1. Executive Overview
+
+![Executive Overview](Dashboard_Screenshots/01_Exceutive_Overview.png)
+
+### 2. Restaurant & Customer Analysis
+
+![Restaurant & Customer Analysis](Dashboard_Screenshots/02_Restaurants_and_customer_visuals.png)
+
+## 3.Delivery and Operations
+![Delivery & Operations](Dashboard_Screenshots/03_Delivery%20and%20Operations%20.png)
